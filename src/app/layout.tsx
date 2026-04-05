@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "Voice Assistant — Offline",
+  description: "An offline voice assistant running in your browser",
 };
 
 export default function RootLayout({
